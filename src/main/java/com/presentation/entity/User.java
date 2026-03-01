@@ -37,7 +37,7 @@ public class User {
 	private String email;
 	private Long phone;
 	
-	@JsonIgnore
+//	@JsonIgnore
 	private String password;
 
 	@OneToMany(mappedBy = "user")
